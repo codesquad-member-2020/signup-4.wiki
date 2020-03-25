@@ -80,7 +80,7 @@ Authorization: none
     userId: "javajigi", 
     password: "password", 
     email: "javajigi@gmail.com", 
-    gender: "여자", 
+    gender: "female", 
     username: "testUserName", 
     birthDate: "2020-01-01", 
     mobile: "01012341234"
