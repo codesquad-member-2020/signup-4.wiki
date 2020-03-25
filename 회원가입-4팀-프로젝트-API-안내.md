@@ -24,6 +24,7 @@ Authorization: none
 
 사용자의 가입정보를 Body에 담아 전송합니다.
 
+#### Request
 |키|설명|필수(기본값)|타입
 |------|------|--------------------|---|
 |userId|사용자의 아이디|O|String|
@@ -33,3 +34,25 @@ Authorization: none
 |username|사용자의 이름|O|String|
 |birthDate|사용자의 생년월일|O|String|
 |mobile|사용자의 휴대폰 번호. 010-XXXX-XXXX의 형태로 받습니다.|O|String|
+
+#### Response
+응답바디로 JSON 객체는 다음의 메시지를 포함합니다.
+|키|설명|타입|
+|valid|처리 여부를 반환합니다.|boolean|
+|errorMessage|에러 메시지를 반환합니다.|boolean|
+
+##### 예시
+* 올바르게 처리되었을 경우 다음의 메시지를 출력합니다.
+```
+{
+    "valid": true,
+    "errorMessage": null
+}
+```
+* 올바르게 처리되지 않았을 경우 다음의 메시지를 출력합니다.
+```
+{
+    "valid": false,
+    "errorMessage": 로그인에 실패하였습니다.
+}
+```
