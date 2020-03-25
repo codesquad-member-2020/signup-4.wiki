@@ -29,6 +29,7 @@ heroku git:remote -a 헤로쿠 앱 이름
 ```
 
 * 우리는 BE-workspace 폴더 내에 있는 프로젝트를 배포한다고 가정한다.
+* 아래 명령어를 활용하여 heroku에 우리의 BE-workspace 폴더 내부 프로젝트를 푸시한다. [참고 링크](https://stackoverflow.com/questions/7539382/how-can-i-deploy-push-only-a-subdirectory-of-my-git-repo-to-heroku)
 
 ```
 git subtree push --prefix BE-workspace heroku master
