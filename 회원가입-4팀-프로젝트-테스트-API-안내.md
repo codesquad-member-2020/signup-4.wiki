@@ -1,5 +1,7 @@
 # 문서의 목적
 * 회원가입 4팀 프로젝트의 API 사용을 안내하기 위한 문서입니다.
+* API의 메인 링크는 다음과 같습니다. https://codesquad-signup4-testapis.herokuapp.com/
+* API의 상태를 업데이트 하는 자동화 문서의 링크는 다음과 같습니다. https://codesquad-signup4-testapis.herokuapp.com/swagger-ui.html
 
 # 테스트 API
 * 프론트엔드 및 iOS의 원활한 개발 지원을 위해 백엔드 서버에서 가상의 데이터(dump data)를 제공합니다.
@@ -12,7 +14,7 @@
 	- [v] 로그인 기능
 	- [ ] 세션 사용자 정보 확인 기능 [지원 예정]
 
-## 회원가입 기능
+## 회원가입 테스트 기능
 * 사용자의 회원가입 요청이 정상적으로 동작하는 지 테스트할 수 있는 기능입니다. 
 * 실제로 데이터베이스에 회원의 정보가 저장되지 않습니다.
 
@@ -85,9 +87,15 @@ Authorization: none
 }
 ```
 
-## 중복 아이디 체크 기능
+## 중복 아이디 체크 테스트 기능
 #### 경고: 자바지기라는 덤프 사용자를 체크하는 기능입니다.
 * 회원가입 시 중복 아이디가 이미 저장되어 있는 지 체크하는 기능입니다.
+
+```
+GET /api/users/duplicate/checkId HTTP/1.1
+Host: https://codesquad-signup4-testapis.herokuapp.com/
+Authorization: none
+```
 
 #### Request
 |키|설명|값(예시)|
@@ -115,6 +123,12 @@ Authorization: none
 #### 경고: 자바지기라는 덤프 사용자를 체크하는 기능입니다.
 * 회원가입 시 중복 이메일이 이미 저장되어 있는 지 체크하는 기능입니다.
 
+```
+GET /api/users/duplicate/checkEmail HTTP/1.1
+Host: https://codesquad-signup4-testapis.herokuapp.com/
+Authorization: none
+```
+
 #### Request
 |키|설명|값(예시)|
 |------|------|--------------------|
@@ -139,6 +153,12 @@ Authorization: none
 ## 중복 휴대폰 번호 체크 기능
 #### 경고: 자바지기라는 덤프 사용자를 체크하는 기능입니다.
 * 회원가입 시 중복 휴대폰 번호가 이미 저장되어 있는 지 체크하는 기능입니다.
+
+```
+GET /api/users/duplicate/checkMobile HTTP/1.1
+Host: https://codesquad-signup4-testapis.herokuapp.com/
+Authorization: none
+```
 
 #### Request
 |키|설명|값(예시)|
