@@ -58,3 +58,33 @@ Authorization: none
     "errorMessage": 로그인에 실패하였습니다.
 }
 ```
+## 덤프 데이터 테스트 유저 설명
+* 중복 아이디 체크 기능, 중복 이메일 체크 기능, 중복 휴대폰 번호 체크 기능, 로그인 기능에 사용되는 테스트 유저입니다.
+* 위에 명시된 기능을 테스트하고자 할 경우, 반드시 해당 유저의 데이터로만 테스트하셔야 합니다.
+
+|키|설명|값
+|------|------|--------------------|
+|userId|테스트 유저 아이디|"javajigi"|
+|password|테스트 유저 비밀번호|"password"|
+|email|테스트 유저 이메일|"javajigi@gmail.com"|
+|gender|테스트 유저 성별|"여자"|
+|username|테스트 유저 이름|"testUserName"|
+|birthDate|테스트 유저 생년월일|"2020-01-01"|
+|mobile|테스트 유저 휴대폰 번호|"01012341234"|
+
+#### JSON 형태
+```
+{ 
+    userId: "javajigi", 
+    password: "password", 
+    email: "javajigi@gmail.com", 
+    gender: "여자", 
+    username: "testUserName", 
+    birthDate: "2020-01-01", 
+    mobile: "01012341234"
+}
+```
+
+## 중복 이메일 체크 기능
+#### 경고: 자바지기라는 덤프 사용자를 체크하는 기능입니다.
+* 회원가입 시 중복 이메일이 이미 저장되어 있는 지 체크하는 기능입니다.
