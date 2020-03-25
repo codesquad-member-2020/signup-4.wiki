@@ -98,7 +98,7 @@ Authorization: none
 |userId|입력받은 유저 아이디|"honux"|
 |password|입력받은 유저 비밀번호|"testPassword"|
 
-## 로그인된 사용자의 개인 정보 출력 기능(추후 제공)
+## 로그인된 사용자의 개인 정보 출력 기능(구현 진행 중)
 * 현재 구현 중입니다.
 * 테스트 유저인 자바지기의 개인 정보가 별도의 Value Object에 담겨 JSON 형태로 반환됩니다.
 
