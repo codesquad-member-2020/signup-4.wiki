@@ -1,5 +1,5 @@
 # 문서의 목적
-* 회원가입 4팀 프로젝트의 API 사용을 안내하기 위한 문서입니다.
+* 회원가입 4팀 프로젝트의 테스트 API 사용을 안내하기 위한 문서입니다.
 * API의 메인 링크는 다음과 같습니다. https://codesquad-signup4-testapis.herokuapp.com/
 * API의 상태를 업데이트 하는 자동화 문서의 링크는 다음과 같습니다. https://codesquad-signup4-testapis.herokuapp.com/swagger-ui.html
 
