@@ -35,7 +35,7 @@ Authorization: none
 |userName|사용자의 이름|O|String|
 |birthDate|사용자의 생년월일|O|String|
 |mobile|사용자의 휴대폰 번호. 010-XXXX-XXXX의 형태로 받습니다.|O|String|
-|interest|사용자의 관심사. ```"축구"```, ```"야구"``` 형태로 받습니다. 관심사 간에는 컴마로 구분되어야 합니다.|String|
+|interest|사용자의 관심사. ```"축구"```, ```"야구"``` 형태로 받습니다. 관심사 간에는 컴마로 구분되어야 합니다.|O|String|
 
 #### Response
 응답바디로 JSON 객체는 다음의 메시지를 포함합니다.
