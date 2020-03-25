@@ -28,11 +28,11 @@ Authorization: none
 #### Request
 |키|설명|필수(기본값)|타입
 |------|------|--------------------|---|
-|userId|사용자의 아이디|O|String|
+|userID|사용자의 아이디|O|String|
 |password|사용자의 비밀번호|O|String|
 |email|사용자의 이메일|O|String|
-|gender|사용자의 성별, ```"남자"``` 와 ```"여자"``` 만 받을 수 있습니다.|O|String|
-|username|사용자의 이름|O|String|
+|gender|사용자의 성별, ```"male"``` 와 ```"female"``` 만 받을 수 있습니다.|O|String|
+|userName|사용자의 이름|O|String|
 |birthDate|사용자의 생년월일|O|String|
 |mobile|사용자의 휴대폰 번호. 010-XXXX-XXXX의 형태로 받습니다.|O|String|
 |interest|사용자의 관심사. ```"축구"```, ```"야구"``` 형태로 받습니다. 관심사 간에는 컴마로 구분되어야 합니다.|String|
@@ -69,7 +69,7 @@ Authorization: none
 |userId|테스트 유저 아이디|"javajigi"|
 |password|테스트 유저 비밀번호|"password"|
 |email|테스트 유저 이메일|"javajigi@gmail.com"|
-|gender|테스트 유저 성별|"여자"|
+|gender|테스트 유저 성별|"female"|
 |username|테스트 유저 이름|"testUserName"|
 |birthDate|테스트 유저 생년월일|"2020-01-01"|
 |mobile|테스트 유저 휴대폰 번호|"01012341234"|
@@ -90,13 +90,13 @@ Authorization: none
 ## 중복 체크 기능
 ### 중복 체크용 덤프 데이터 설명
 * 중복 아이디 체크, 중복 이메일 체크, 중복 휴대폰 번호 체크에는 다음의 덤프 데이터를 사용합니다.
-|키|설명|값|
+|키|설명|값
 |------|------|--------------------|
 |userId|테스트 유저 아이디|"testUserId"|
 |password|테스트 유저 비밀번호|"testPassword"|
 |email|테스트 유저 이메일|"testEmail@gmail.com"|
-|gender|테스트 유저 성별|"female"|
-|username|테스트 유저 이름|"testUsername"|
+|gender|테스트 유저 성별|"feamle"|
+|username|테스트 유저 이름|"testUserName"|
 |birthDate|테스트 유저 생년월일|"2020-01-01"|
 |mobile|테스트 유저 휴대폰 번호|"01012341234"|
 
