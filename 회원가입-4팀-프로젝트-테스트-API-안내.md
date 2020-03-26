@@ -139,7 +139,7 @@ Authorization: none
 * 회원가입 시 중복 아이디가 이미 저장되어 있는 지 체크하는 기능입니다.
 
 ```
-GET /api/users/duplicate/checkId HTTP/1.1
+GET /api/users/duplicate/checkID HTTP/1.1
 Host: https://codesquad-signup4-testapis.herokuapp.com/
 Authorization: none
 ```
@@ -162,7 +162,7 @@ Authorization: none
 #### Request
 |키|설명|값(예시)|
 |------|------|--------------------|
-|userId|중복 체크를 하고 싶은 아이디|"honux"|
+|id|중복 체크를 하고 싶은 아이디|"honux"|
 
 #### 예시
 * 올바르게 처리되었을 경우 다음의 메시지를 출력합니다.
