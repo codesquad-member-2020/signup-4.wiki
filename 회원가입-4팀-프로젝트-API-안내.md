@@ -3,8 +3,6 @@
 * API의 메인 링크는 다음과 같습니다. https://codesquad-signup4-featureapis.herokuapp.com/
 * API의 상태를 업데이트 하는 자동화 문서의 링크는 다음과 같습니다. https://codesquad-signup4-featureapis.herokuapp.com/swagger-ui.html
 
-# 현재 배포 준비 중입니다. 사용하실 수 없습니다.
-
 # API 문서 안내
 * 이번 API에서 제공되는 기능은 다음과 같습니다. 현재 API 배포 준비 중입니다.
 	- [x] 회원가입 기능
