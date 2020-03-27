@@ -17,7 +17,7 @@
 
 |키|설명|기본값|타입
 |------|------|--------------------|---|
-|userID|사용자의 아이디|'testUserId'|String|
+|userID|사용자의 아이디|'testuserid'|String|
 |password|사용자의 비밀번호|'abc!@12A'|String|
 |email|사용자의 이메일|'testEmail@google.com'|String|
 |gender|사용자의 성별, ```"male"``` 와 ```"female"``` 만 받을 수 있습니다.|'female'|String|
