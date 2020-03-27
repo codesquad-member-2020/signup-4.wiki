@@ -13,14 +13,18 @@
 	- [x] 세션 사용자 정보 확인 기능
 
 ## 데이터베이스 상에 미리 등록된 유저
-|------|------|--------------------|
-|userID|사용자의 아이디|'testUserId'|
-|password|사용자의 비밀번호|'abc!@12A'|
-|email|사용자의 이메일|'testEmail@google.com'|
-|gender|사용자의 성별|'female'|
-|birthDate|사용자의 생년월일|'2020-01-01'|
-|mobile|사용자의 휴대폰 번호. 010-XXXX-XXXX의 형태로 받습니다.|'01012341234'|
-|interest|사용자의 관심사|설정되지 않음(null)|
+
+
+|키|설명|기본값|타입
+|------|------|--------------------|---|
+|userID|사용자의 아이디|'testUserId'|String|
+|password|사용자의 비밀번호|'abc!@12A'|String|
+|email|사용자의 이메일|'testEmail@google.com'|String|
+|gender|사용자의 성별, ```"male"``` 와 ```"female"``` 만 받을 수 있습니다.|'female'|String|
+|userName|사용자의 이름|'testUserName'|String|
+|birthDate|사용자의 생년월일|'2020-01-01'|String|
+|mobile|사용자의 휴대폰 번호. 010-XXXX-XXXX의 형태로 받습니다.|'01012341234'|String|
+|interest|사용자의 관심사. ```"축구"```, ```"야구"``` 형태로 받습니다. 관심사 간에는 컴마로 구분되어야 합니다.|설정되지 않음(null)|String|
 
 ## 회원가입 기능
 * 사용자의 회원가입 요청을 전송하는 API입니다.
